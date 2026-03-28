@@ -120,6 +120,19 @@
             line-height: 1.2;
         }
 
+        /* Thêm CSS cho các thẻ link (<a>) bên trong danh sách */
+        .timeline-content ul li a {
+            color: var(--text-color);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border-bottom: 1px solid transparent;
+        }
+
+        .timeline-content ul li a:hover {
+            color: var(--primary-color);
+            border-bottom: 1px solid var(--primary-color);
+        }
+
         /* Style cho phần chèn ảnh */
         .image-placeholder {
             margin: 20px 0;
@@ -173,23 +186,23 @@
                 </div>
 
                 <ul>
-                    <li>Kịch bản MC</li>
-                    <li>File ảnh Tổ Ngài La Hầu La, file Võ nhạc, file Văn Nghệ</li>
-                    <li>Kế hoạch thi thăng đai</li>
-                    <li>Quyết định Tổ Chức kì thi thăng đai</li>
-                    <li>Sơ đồ thi thăng đai</li>
-                    <li>Chuẩn bị DS các thí sinh thi thăng đai, phân rõ theo từng bàn giám khảo</li>
-                    <li>Chuẩn bị Chương trình huấn luyện và Lý thuyết võ đạo</li>
-                    <li>Chuẩn bị ghim bấm, bút, phiếu thi dự phòng</li>
-                    <li>Thu tiền lệ phí thi</li>
-                    <li>Đặt đai và may đai</li>
-                    <li>Quay bài clip để thi khảo trước khi thi</li>
-                    <li>Chuẩn bị tiền bồi dưỡng cho Ban Huấn Luyện</li>
-                    <li>Chuẩn bị khăn trải bàn, bàn, dụng cụ đối kháng, xà đơn</li>
-                    <li>Thông báo đặt suất ăn, đặt chỗ nghỉ lại</li>
-                    <li>In phiếu thi + văn bằng chứng nhận cho các võ sinh</li>
-                    <li>Chuẩn bị thủ tục nhập môn (nếu có): Thủ tục nghi thức nhập môn, Đơn thỉnh nguyện nhập môn</li>
-                    <li>Kiểm tra các phiếu dự thi (đảm bảo chữ ký của HLV và võ sinh)</li>
+                    <li><a href="#" target="_blank">Kịch bản MC</a></li>
+                    <li><a href="#" target="_blank">File ảnh Tổ Ngài La Hầu La, file Võ nhạc, file Văn Nghệ</a></li>
+                    <li><a href="#" target="_blank">Kế hoạch thi thăng đai</a></li>
+                    <li><a href="#" target="_blank">Quyết định Tổ Chức kì thi thăng đai</a></li>
+                    <li><a href="#" target="_blank">Sơ đồ thi thăng đai</a></li>
+                    <li><a href="#" target="_blank">Chuẩn bị DS các thí sinh thi thăng đai, phân rõ theo từng bàn giám khảo</a></li>
+                    <li><a href="#" target="_blank">Chuẩn bị Chương trình huấn luyện và Lý thuyết võ đạo</a></li>
+                    <li><a href="#" target="_blank">Chuẩn bị ghim bấm, bút, phiếu thi dự phòng</a></li>
+                    <li><a href="#" target="_blank">Thu tiền lệ phí thi</a></li>
+                    <li><a href="#" target="_blank">Đặt đai và may đai</a></li>
+                    <li><a href="#" target="_blank">Quay bài clip để thi khảo trước khi thi</a></li>
+                    <li><a href="#" target="_blank">Chuẩn bị tiền bồi dưỡng cho Ban Huấn Luyện</a></li>
+                    <li><a href="#" target="_blank">Chuẩn bị khăn trải bàn, bàn, dụng cụ đối kháng, xà đơn</a></li>
+                    <li><a href="#" target="_blank">Thông báo đặt suất ăn, đặt chỗ nghỉ lại</a></li>
+                    <li><a href="#" target="_blank">In phiếu thi + văn bằng chứng nhận cho các võ sinh</a></li>
+                    <li><a href="#" target="_blank">Chuẩn bị thủ tục nhập môn (nếu có): Thủ tục nghi thức nhập môn, Đơn thỉnh nguyện nhập môn</a></li>
+                    <li><a href="#" target="_blank">Kiểm tra các phiếu dự thi (đảm bảo chữ ký của HLV và võ sinh)</a></li>
                 </ul>
             </div>
         </div>
@@ -204,17 +217,17 @@
                 </div>
 
                 <ul>
-                    <li>Thông báo võ sinh tập trung để khởi động</li>
-                    <li>Tập Trung võ sinh lễ Phật và Lễ Tổ</li>
-                    <li>Phát phiếu dự thi cho các võ sinh</li>
-                    <li>Dự lễ khai mạc kì thi</li>
-                    <li>Văn nghệ khai mạc: Kiểm tra âm thanh, hình ảnh, mic,...</li>
-                    <li>BGK thông báo bắt đầu kì thi</li>
-                    <li>Trong lúc thi, võ sinh nào thi xong, ở các khâu, sẽ nộp lại phiếu thi bàn thư ký để gửi Thầy CM xem duyệt, kí và đóng dấu ĐẠT</li>
-                    <li>Thư ký sẽ tổng hợp các phiếu thi đạt để cộng điểm và dùng máy tính để chọn ra những em thủ khoa, á khoa các cấp đai chuyển tiếp: lam -> lục, lục -> hồng, hồng -> hoàng</li>
-                    <li>Sau khi kết thúc đối kháng: Cộng điểm, tổng kết DS, thống kê thủ khoa, á khoa, tổng số lượng đạt, không đạt, hủy thi và gửi kết quả về bàn giám khảo. <em>(Ghi chú: Trong thời gian này có thể có tiết mục võ nhạc/văn nghệ)</em></li>
-                    <li>Sau khi công bố kết quả xong, thực hiện nghi thức trao đai và đổi đai</li>
-                    <li>Lễ Tổ, lễ Thầy và chụp ảnh kết thúc kì thi</li>
+                    <li><a href="#" target="_blank">Thông báo võ sinh tập trung để khởi động</a></li>
+                    <li><a href="#" target="_blank">Tập Trung võ sinh lễ Phật và Lễ Tổ</a></li>
+                    <li><a href="#" target="_blank">Phát phiếu dự thi cho các võ sinh</a></li>
+                    <li><a href="#" target="_blank">Dự lễ khai mạc kì thi</a></li>
+                    <li><a href="#" target="_blank">Văn nghệ khai mạc: Kiểm tra âm thanh, hình ảnh, mic,...</a></li>
+                    <li><a href="#" target="_blank">BGK thông báo bắt đầu kì thi</a></li>
+                    <li><a href="#" target="_blank">Trong lúc thi, võ sinh nào thi xong, ở các khâu, sẽ nộp lại phiếu thi bàn thư ký để gửi Thầy CM xem duyệt, kí và đóng dấu ĐẠT</a></li>
+                    <li><a href="#" target="_blank">Thư ký sẽ tổng hợp các phiếu thi đạt để cộng điểm và dùng máy tính để chọn ra những em thủ khoa, á khoa các cấp đai chuyển tiếp: lam -> lục, lục -> hồng, hồng -> hoàng</a></li>
+                    <li><a href="#" target="_blank">Sau khi kết thúc đối kháng: Cộng điểm, tổng kết DS, thống kê thủ khoa, á khoa, tổng số lượng đạt, không đạt, hủy thi và gửi kết quả về bàn giám khảo. <em>(Ghi chú: Trong thời gian này có thể có tiết mục võ nhạc/văn nghệ)</em></a></li>
+                    <li><a href="#" target="_blank">Sau khi công bố kết quả xong, thực hiện nghi thức trao đai và đổi đai</a></li>
+                    <li><a href="#" target="_blank">Lễ Tổ, lễ Thầy và chụp ảnh kết thúc kì thi</a></li>
                 </ul>
             </div>
         </div>
@@ -229,10 +242,10 @@
                 </div>
 
                 <ul>
-                    <li>Ban thư ký sẽ scan kết quả để gửi cho các đơn vị xem kết quả (số lượng đạt, không đạt, hủy thi)</li>
-                    <li>Tổng hợp lại số tiền thu được, gửi báo cáo kết quả chi phí cho Thầy Chưởng Môn</li>
-                    <li>Tổng hợp các bằng chứng nhận không đạt và hủy thi gửi lại cho Thầy Chưởng Môn</li>
-                    <li>Nhắn các đơn vị sao lưu các bằng chứng nhận để phục vụ cho kì thi thăng đai tiếp theo</li>
+                    <li><a href="#" target="_blank">Ban thư ký sẽ scan kết quả để gửi cho các đơn vị xem kết quả (số lượng đạt, không đạt, hủy thi)</a></li>
+                    <li><a href="#" target="_blank">Tổng hợp lại số tiền thu được, gửi báo cáo kết quả chi phí cho Thầy Chưởng Môn</a></li>
+                    <li><a href="#" target="_blank">Tổng hợp các bằng chứng nhận không đạt và hủy thi gửi lại cho Thầy Chưởng Môn</a></li>
+                    <li><a href="#" target="_blank">Nhắn các đơn vị sao lưu các bằng chứng nhận để phục vụ cho kì thi thăng đai tiếp theo</a></li>
                 </ul>
             </div>
         </div>
